@@ -1,0 +1,269 @@
+main {
+  padding: 18px 22px;
+}
+
+header {
+  margin-bottom: 12px;
+}
+
+header h1 {
+  font-size: 24px;
+}
+
+.notice {
+  margin-bottom: 12px;
+  padding: 9px 12px;
+}
+
+.manager {
+  padding: 15px;
+  max-height: calc(100vh - 112px);
+}
+
+.section-title h2 {
+  font-size: 19px;
+}
+
+.section-title p {
+  margin: 5px 0;
+  font-size: 12px;
+}
+
+.manager form {
+  gap: 8px;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.manager input,
+.manager select {
+  min-width: 100px;
+  padding: 7px 8px;
+}
+
+.manager form .boolean-field {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  align-self: flex-end;
+  gap: 7px;
+  height: 34px;
+  padding: 0 9px;
+  border: 1px solid #d8deea;
+  border-radius: 8px;
+  background: white;
+  color: #4f5e76;
+  white-space: nowrap;
+}
+
+.manager form .boolean-field input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  min-width: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+.searchbar {
+  margin: 8px 0;
+}
+
+.searchbar input {
+  padding: 8px;
+}
+
+.data-grid-wrap {
+  min-height: 100px;
+  overflow: auto;
+  border: 1px solid #dfe4ed;
+  border-radius: 8px;
+}
+
+.data-grid {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.editable-grid {
+  table-layout: fixed;
+}
+
+.data-grid th,
+.data-grid td {
+  padding: 7px 9px;
+  border-right: 1px solid #e5e9f0;
+  border-bottom: 1px solid #e5e9f0;
+  text-align: left;
+}
+
+.editable-grid th,
+.editable-grid td {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.data-grid th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: #eef2f8;
+  color: #4b5870;
+  font-weight: 800;
+}
+
+.data-grid tbody tr:nth-child(even) td {
+  background: #f9fafc;
+}
+
+.data-grid tbody tr:hover td {
+  background: #edf3ff;
+}
+
+.data-grid button {
+  padding: 5px 8px;
+  font-size: 11px;
+}
+
+.editable-grid td:not(:last-child) {
+  cursor: cell;
+}
+
+.editable-grid td:not(:last-child):hover {
+  box-shadow: inset 0 0 0 1px #8292ed;
+}
+
+.editable-grid td input,
+.editable-grid td select {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 4px 6px;
+  border: 1px solid #7183eb;
+  border-radius: 4px;
+}
+
+.teacher-class-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(300px, .7fr);
+  gap: 12px;
+  height: calc(100vh - 112px);
+}
+
+.homeroom-overview .data-grid {
+  min-width: 0;
+}
+
+.homeroom-grade-tables {
+  display: grid;
+  gap: 13px;
+  min-height: 0;
+  overflow: auto;
+  padding-right: 3px;
+}
+
+.homeroom-grade h3 {
+  margin: 2px 0 6px;
+  color: #46536b;
+  font-size: 14px;
+}
+
+.homeroom-grade .data-grid-wrap {
+  max-height: 260px;
+}
+
+.data-grid tbody tr.homeroom-missing td,
+.data-grid tbody tr.homeroom-missing:nth-child(even) td,
+.data-grid tbody tr.homeroom-missing:hover td {
+  background: #fff0f0;
+  color: #b12635;
+  font-weight: 700;
+}
+
+.embedded-manager {
+  min-width: 0;
+  max-height: none;
+}
+
+.embedded-manager form {
+  max-height: 180px;
+  overflow: auto;
+}
+
+.data-grid tr.grade-start td {
+  border-top: 3px solid #7f8da5;
+}
+
+.grade-filter {
+  display: flex;
+  gap: 2px;
+  margin: 0;
+  padding: 3px;
+  border: 1px solid #d8deea;
+  border-radius: 9px;
+  background: #f6f8fb;
+}
+
+.grade-filter label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 7px;
+  border-radius: 6px;
+  color: #526078;
+  font-size: 11px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.grade-filter label:has(input:checked) {
+  background: #5266ee;
+  color: white;
+}
+
+.grade-filter input {
+  flex: none;
+  width: 12px;
+  height: 12px;
+  min-width: 12px;
+  margin: 0;
+  padding: 0;
+}
+
+.combined-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 12px;
+  min-height: 0;
+  flex: 1;
+}
+
+.combined-layout > section {
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  flex-direction: column;
+}
+
+.combined-grid,
+.combined-list {
+  flex: 1;
+  max-height: none;
+}
+
+.subheading {
+  margin: 4px 0 7px;
+  font-size: 14px;
+}
+
+@media (max-width: 1100px) {
+  .combined-layout,
+  .teacher-class-layout {
+    grid-template-columns: 1fr;
+  }
+}
